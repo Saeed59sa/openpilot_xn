@@ -40,13 +40,14 @@ FW_VERSIONS = {
   },
   CAR.TESLA_MODEL_Y_JUNIPER: {
     (Ecu.eps, 0x730, None): [
-      b'\x01\x0113\x04\x00\x01\x00\x00\x00\t\x00\x00\x00\x01\x00\x00\xff\xff'
+      b'TeMYG4_Main_0.0.0 (67),Y4OC003.04.3',
     ],
   },
   CAR.TESLA_MODEL_X: {
     (Ecu.eps, 0x730, None): [
       b'TeM3_SP_XP002p2_0.0.0 (23),XPR003.6.0',
       b'TeM3_SP_XP002p2_0.0.0 (23),XP003.6.0',
+      b'TeM3_SP_XP002p2_0.0.0 (36),XP003.10.0',
     ],
   },
   CAR.TESLA_MODEL_X_HW1: {
